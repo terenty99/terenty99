@@ -4,7 +4,9 @@ I'm currently building [**PSYCHIS**](https://github.com/terenty99/PSYCHIS), a sp
 
 ## Tech stack
 
-<img src="https://skillicons.dev/icons?i=js,py,html,css,react,electron,vite,tailwind,fastapi,nodejs,git,github,githubactions&amp;theme=dark&amp;perline=7" alt="JavaScript, Python, HTML, CSS, React, Electron, Vite, Tailwind CSS, FastAPI, Node.js, Git, GitHub and GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=js,py,html,css,react,electron,vite,tailwind&amp;theme=dark" alt="JavaScript, Python, HTML, CSS, React, Electron, Vite and Tailwind CSS" />
+<br />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,git,github,githubactions,pytorch&amp;theme=dark" alt="FastAPI, Node.js, Git, GitHub, GitHub Actions and PyTorch" />&nbsp;&nbsp;<img src="assets/data-tools.svg" height="48" alt="pandas and CatBoost" />
 
 ## Featured projects
 

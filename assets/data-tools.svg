@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104.25" height="48" viewBox="0 0 556 256">
+  <title>pandas and CatBoost</title>
+  <!-- pandas mark from https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg -->
+  <rect width="256" height="256" rx="60" fill="#f4f4f5"/>
+  <g transform="translate(40 40) scale(1.375)">
+    <path fill="#130754" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/>
+    <path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/>
+    <path fill="#130754" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/>
+    <path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/>
+    <path fill="#130754" d="M90.248 0h13.99v96.554h-13.99Z"/>
+  </g>
+  <!-- CatBoost mark from https://github.com/lfai/lfai-landscape/blob/main/hosted_logos/catboost.svg -->
+  <rect x="300" width="256" height="256" rx="60" fill="#242938"/>
+  <g transform="translate(330 42) scale(.6)">
+    <polygon points="6.968 4.612 6.968 285.058 243.026 285.058 321.713 144.835 242.018 4.612 6.968 4.612" fill="#fc0"/>
+    <circle cx="182.94586" cy="84.70822" r="30.91657" fill="red"/>
+    <rect x="164.90939" y="102.90747" width="7.73316" height="72.63353" transform="translate(34.11675 -33.21593) rotate(12.49417)" fill="red"/>
+    <circle cx="114.34758" cy="84.70822" r="30.91657" fill="white"/>
+    <rect x="125.81851" y="104.54676" width="7.73316" height="72.63353" transform="translate(286.77342 250.33503) rotate(167.50583)" fill="white"/>
+    <circle cx="225.9926" cy="126.57106" r="22.07397" fill="white"/>
+    <rect x="192.20417" y="129.20308" width="7.28063" height="51.85925" transform="translate(211.09095 404.50946) rotate(-131.88212)" fill="white"/>
+    <circle cx="71.35883" cy="129.53378" r="22.07397" fill="white"/>
+    <rect x="98.73325" y="131.22231" width="7.28063" height="51.85925" transform="translate(286.98047 190.27854) rotate(133.25457)" fill="white"/>
+    <circle cx="149.71257" cy="199.81445" r="43.88276" fill="red"/>
+  </g>
+</svg>
