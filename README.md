@@ -1,14 +1,10 @@
-<div align="center">
-  <img src="assets/banner.svg" width="100%" alt="terenty99 — software development, AI and knowledge visualization" />
-  <p>I build software for exploring ideas, connecting information and making research more interactive.</p>
-  <p><a href="https://github.com/terenty99/PSYCHIS"><img src="https://img.shields.io/badge/Currently_building-PSYCHIS-8b5cf6?style=flat-square&logo=github&logoColor=white&labelColor=171c2f" alt="Currently building PSYCHIS" /></a></p>
-</div>
+# Hi, I'm terenty99
+
+I'm currently building [**PSYCHIS**](https://github.com/terenty99/PSYCHIS), a spatial research workspace. My interests include software development, graph algorithms and interactive interfaces.
 
 ## Tech stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,html,css,react,electron,vite,tailwind,fastapi,nodejs,git,github,githubactions&amp;theme=dark&amp;perline=7" alt="JavaScript, Python, HTML, CSS, React, Electron, Vite, Tailwind CSS, FastAPI, Node.js, Git, GitHub and GitHub Actions" />
-</div>
+<img src="https://skillicons.dev/icons?i=js,py,html,css,react,electron,vite,tailwind,fastapi,nodejs,git,github,githubactions&amp;theme=dark&amp;perline=7" alt="JavaScript, Python, HTML, CSS, React, Electron, Vite, Tailwind CSS, FastAPI, Node.js, Git, GitHub and GitHub Actions" />
 
 ## Featured projects
 
