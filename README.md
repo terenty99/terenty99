@@ -1,6 +1,6 @@
 # Hi, I'm Terentii
 
-I'm currently building [**PSYCHIS**](https://github.com/terenty99/PSYCHIS), a spatial research workspace. My interests include software development, graph algorithms and interactive interfaces.
+I'm currently building [**PSYCHIS**](https://github.com/terenty99/PSYCHIS), a spatial research workspace. My interests include software development,machine learning, graph algorithms and interactive interfaces.
 
 ## Tech stack
 
