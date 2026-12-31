@@ -16,11 +16,11 @@
 
 An AI-assisted spatial research workspace. Explore sources, organize discoveries into connected cards, and follow new questions on a persistent canvas.
 
-<a href="https://github.com/terenty99/PSYCHIS"><img src="https://raw.githubusercontent.com/terenty99/PSYCHIS/main/public/psychis-readme.gif" alt="PSYCHIS — animated preview of research cards and connections on a spatial canvas" width="100%" /></a>
+<a href="https://github.com/terenty99/PSYCHIS"><img src="assets/psychis-preview.jpg" alt="PSYCHIS — research cards, source previews and connections on a spatial canvas" width="100%" /></a>
 
 `React` · `Electron` · `Python` · `FastAPI` · `Vite`
 
-[Source code](https://github.com/terenty99/PSYCHIS) · [Releases](https://github.com/terenty99/PSYCHIS/releases) · [Prototype](https://github.com/terenty99/psychis_demo_mock)
+[Source code](https://github.com/terenty99/PSYCHIS) · [Watch demo](https://github.com/terenty99/PSYCHIS/blob/main/public/psychis-readme.gif) · [Releases](https://github.com/terenty99/PSYCHIS/releases) · [Prototype](https://github.com/terenty99/psychis_demo_mock)
 
 | Project | Description |
 | --- | --- |
