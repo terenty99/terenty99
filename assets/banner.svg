@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
+  <title id="title">terenty99</title>
+  <desc id="desc">Software development, AI and knowledge visualization. A network of connected points and lines on a dark blue background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101528"/>
+      <stop offset="1" stop-color="#121d36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="42%" r="58%">
+      <stop stop-color="#5263c5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#5263c5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#91a0dd" opacity=".15"/>
+    </pattern>
+    <linearGradient id="accent">
+      <stop stop-color="#a9b5ff"/>
+      <stop offset="1" stop-color="#77e6ce"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="958" height="242" rx="17"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="244" fill="url(#background)"/>
+    <rect width="960" height="244" fill="url(#glow)"/>
+    <rect x="500" width="460" height="244" fill="url(#grid)"/>
+    <g fill="none" stroke-width="1.2" stroke="#8293db" opacity=".38">
+      <path d="M547 24 L616 85 L700 47 L762 110 L850 57 L923 105 M560 187 L616 85 L680 161 L762 110 L836 186 L923 105 M700 47 L680 161 L722 222 M850 57 L836 186 L905 226 M616 85 L762 110 L930 22 M547 24 L560 187 L640 236"/>
+      <path d="M680 161 L836 186 M762 110 L923 105 M700 47 L850 57 M762 110 L722 222" stroke-dasharray="3 6" opacity=".8"/>
+    </g>
+    <g fill="#a3afff">
+      <circle cx="547" cy="24" r="3" opacity=".6"/>
+      <circle cx="616" cy="85" r="5"/>
+      <circle cx="700" cy="47" r="4"/>
+      <circle cx="680" cy="161" r="5"/>
+      <circle cx="560" cy="187" r="3" opacity=".6"/>
+      <circle cx="836" cy="186" r="4"/>
+      <circle cx="722" cy="222" r="3" opacity=".6"/>
+      <circle cx="905" cy="226" r="3" opacity=".6"/>
+      <circle cx="923" cy="105" r="4"/>
+      <circle cx="930" cy="22" r="3" opacity=".6"/>
+      <circle cx="640" cy="236" r="2.5" opacity=".6"/>
+    </g>
+    <g fill="none" stroke="#77e6ce">
+      <circle cx="762" cy="110" r="22" opacity=".25"/>
+      <circle cx="762" cy="110" r="13" opacity=".55"/>
+      <circle cx="850" cy="57" r="10" opacity=".45"/>
+    </g>
+    <circle cx="762" cy="110" r="6" fill="#77e6ce"/>
+    <circle cx="850" cy="57" r="4" fill="#77e6ce"/>
+    <path d="M589 102 Q616 47 659 62" fill="none" stroke="#6778ba" stroke-width=".8" opacity=".45"/>
+    <path d="M788 143 Q823 124 851 147" fill="none" stroke="#77e6ce" stroke-width=".8" opacity=".5"/>
+    <g font-family="Arial, 'Segoe UI', sans-serif">
+      <text x="51" y="108" font-size="58" font-weight="700" letter-spacing="-2" fill="#f2f5ff">terenty99<tspan fill="#77e6ce">.</tspan></text>
+      <rect x="54" y="133" width="55" height="3" rx="1.5" fill="url(#accent)"/>
+      <text x="53" y="170" font-size="18" font-weight="500" fill="#c4cce5">Software development · AI · Knowledge visualization</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="242" rx="17" fill="none" stroke="#2d395b" stroke-width="2"/>
+</svg>
